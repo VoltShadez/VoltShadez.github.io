@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="David Perez, Computer Science student and C++ developer. Portfolio featuring Orion, a learning AI chatbot.">
+    <title>David Perez | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="site-title" href="#home">David Perez</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">Computer Science Student &amp; C++ Developer</p>
+                    <h1>Hello, I’m <span>David Perez</span>.</h1>
+                    <p class="hero-text">
+                        I’m a Computer Science student at Full Sail University and a U.S. Navy veteran. I build C++ applications one piece at a time, from planning the classes to testing every way someone could break them. My latest project is Orion, a chatbot that holds a real conversation, learns what you teach him, and waves at you while he does it.
+                    </p>
+                    <div class="button-row">
+                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                    </div>
+                </div>
+
+                <img class="profile-image" src="images/david-perez.jpg" alt="David Perez in a gray suit and purple tie, standing outdoors">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container narrow">
+                <p class="section-label">About Me</p>
+                <h2>Who I Am as a Developer</h2>
+                <p>
+                    Before I started programming, I spent five years in the U.S. Navy as an Aviation Ordnanceman on an aircraft carrier, then moved into inventory control and logistics. Those jobs taught me to be accurate, to own my work, and to track down a problem until I find where it actually started. That turned out to be exactly what debugging is.
+                </p>
+                <p>
+                    At Full Sail I learned C++ from the ground up: classes, vectors, pointers, file I/O and input validation. I grew the most by building real projects and testing them hard. Outside of class I’m teaching myself Java, HTML and C# while working on my own app.
+                </p>
+                <p>
+                    My goal is to become a software developer who builds applications people actually enjoy using. Next I want to keep growing my skills in object-oriented design, get more comfortable with new languages, and keep building projects I can show from start to finish.
+                </p>
+
+                <div class="skills-grid">
+                    <article class="info-card">
+                        <h3>Languages</h3>
+                        <p>C++, HTML, CSS, and currently learning Java and C#</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Tools</h3>
+                        <p>Visual Studio, Git, GitHub, GitHub Projects, GitHub Pages</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Current Focus</h3>
+                        <p>Object-oriented design, debugging, input validation, and testing</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Featured Work</p>
+                <h2>Projects</h2>
+                <p class="section-intro">
+                    A project I planned, built, tested and documented from start to finish, tracked with GitHub Issues and a project board.
+                </p>
+
+                <div class="project-grid single-project">
+                    <article class="project-card">
+                        <img src="images/orion-chat.png" alt="Orion's console window showing his stick figure next to his replies, telling the time and learning a new reply">
+                        <div class="project-content">
+                            <p class="project-type">C++ Console Application</p>
+                            <h3>Orion: A Learning AI Chatbot</h3>
+                            <p>
+                                Orion is a chatbot I built in C++ over four weeks. He already knows everyday conversation, picks up on how you talk, and learns new replies when you teach him. He remembers what he learned and who you are between runs.
+                            </p>
+
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Everyday conversation across more than 200 topics, with replies that match whether you talk casual or formal.</li>
+                                <li>Teach and forget mode that saves what Orion learns to a file, so he keeps it next time.</li>
+                                <li>Remembers his main user and their message count, and greets them when they come back.</li>
+                                <li>An animated stick figure that waves when you say hi or bye and blinks after each reply.</li>
+                                <li>Input validation on every menu and prompt, so bad input or a closed window never crashes him.</li>
+                            </ul>
+
+                            <h4>Languages &amp; Tools</h4>
+                            <p>C++, Visual Studio, Git, GitHub Issues, GitHub Projects</p>
+
+                            <h4>Challenge &amp; What I Learned</h4>
+                            <p>
+                                My biggest challenge was getting Orion to pick the right reply. Short keywords kept catching the wrong messages. For example, "my car broke down" got a reply about money because of the word "broke." I fixed it by matching whole words only, picking the longest keyword that matches, and testing more than 300 real messages. I learned that testing with real input finds the bugs I would never think of myself.
+                            </p>
+
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/VoltShadez/Orion-AI" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="DEMO-VIDEO-LINK" target="_blank" rel="noopener">Watch Demo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container narrow contact-section">
+                <p class="section-label">Contact</p>
+                <h2>Let’s Connect</h2>
+                <p>
+                    Want to talk about a project, an opportunity, or Orion? Reach out through any of these.
+                </p>
+
+                <div class="contact-links">
+                    <a class="button primary" href="https://github.com/VoltShadez" target="_blank" rel="noopener">GitHub</a>
+                    <a class="button secondary" href="https://www.linkedin.com/in/david-perez-8951b1225/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="button secondary" href="mailto:davidpz1051@gmail.com">davidpz1051@gmail.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 David Perez. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>

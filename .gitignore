@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.obsidian/
+.obsidian
+.vs/
+.vs
+# Word copy of my resume stays on my computer, only the PDF goes on the site
+*.docx
